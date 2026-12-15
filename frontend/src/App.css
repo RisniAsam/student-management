@@ -1,0 +1,229 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 30px;
+}
+
+.container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.student-form,
+.details {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+  margin-bottom: 30px;
+}
+
+.student-form h2,
+.details h2,
+section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.student-form h2 {
+  grid-column: 1 / -1;
+}
+
+.student-form input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  background: #f8fafc;
+  transition: 0.2s ease;
+}
+
+.student-form input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.student-form button[type="submit"] {
+  grid-column: 1 / -1;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 13px;
+  font-size: 15px;
+}
+
+.student-form button[type="button"] {
+  background: #64748b;
+  color: #ffffff;
+}
+
+.details p {
+  margin-bottom: 13px;
+  font-size: 15px;
+  color: #475569;
+}
+
+.details b {
+  color: #172554;
+}
+
+.details button {
+  background: #64748b;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 16px;
+  text-align: left;
+}
+
+td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #475569;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+td button:nth-of-type(1) {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+td button:nth-of-type(2) {
+  background: #f59e0b;
+  color: #ffffff;
+}
+
+td button:nth-of-type(3) {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: 1px solid #fecaca;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 15px;
+  }
+
+  .container h1 {
+    font-size: 25px;
+  }
+
+  .student-form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .student-form h2 {
+    grid-column: auto;
+  }
+
+  .student-form button[type="submit"] {
+    grid-column: auto;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  .student-form,
+  .details {
+    padding: 20px;
+  }
+}
+/* View, Edit, Delete buttons-ku space kudukkum */
+td button {
+  margin: 4px;
+  padding: 9px 14px;
+  border-radius: 6px;
+}
+
+/* Action buttons irukkura column */
+td:last-child {
+  white-space: nowrap;
+}
